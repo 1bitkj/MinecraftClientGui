@@ -221,12 +221,14 @@ int WINAPI WinMain(
 				ImGui::Toggle("Hit Color", &hitcolor, config);
 				ImGui::Toggle("Ambient Particles", &ambientparticles, config);
 				ImGui::Toggle("Full Bright", &fullbright, config);
+                break;
+
 
             case 1:
 				ImGui::Toggle("Auto Sprint", &autosprint, config);
 				ImGui::Toggle("Crystal Optimizer", &crystaloptmizer, config);
 				ImGui::Toggle("Anchor Optimizer", &anchoroptimizer, config);
-
+                break;
 
         }
 
